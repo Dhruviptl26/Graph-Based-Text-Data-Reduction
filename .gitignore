@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Dataset and generated artifacts
+data/
+datasets/
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.pth
+*.pt
+*.parquet
+
+# Spark temporary files
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+
+# Backup archives
+*.zip
+*.tar.gz
+
+# Operating system files
+.DS_Store
+Thumbs.db
